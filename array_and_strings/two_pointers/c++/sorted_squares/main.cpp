@@ -16,7 +16,7 @@ int main()
     {
         std::vector<int> result = sortedSquares(testCase);
 
-        std::cout << "The input ";
+        std::cout << "The input {";
         for (const auto &originalValue : testCase)
         {
             std::cout << originalValue << (&originalValue != &testCase.back() ? ", " : "");

@@ -140,17 +140,17 @@ Given an integer array `nums` sorted in non-decreasing order, return an array of
     <img src="diagrams/sorted_squares.png" width="750" height="350">
 </div>
 
-Since the array is sorted, loosely speaking it has some negative elements with squares in decreasing order, then some non-negative elements with squares in increasing order.
+**Full walkthrough:** [sorted_squares.md](sorted_squares.md) (intuition, generated execution traces, correctness proof, complexity derivation, Python vs. C++). **Interactive visualization:** [viz/sorted_squares.html](viz/sorted_squares.html).
 
-For example, with `[-3, -2, -1, 4, 5, 6]`, we have the negative part `[-3, -2, -1]` with squares `[9, 4, 1]`, and the positive part `[4, 5, 6]` with squares `[16, 25, 36]`. Our strategy is to iterate over the negative part in reverse, and the positive part in the forward direction.
+The squares of a sorted array form a valley: decreasing over the negatives, increasing over the non-negatives. The largest square is therefore always at one of the two ends, so two pointers from the ends emit squares largest first into the output, filled from the back.
 
 ## Time Complexity
 
-The time complexity is $O(n)$ because the while or foor loop iterations can never be more than `n`.
+The fill-from-back variant (`sorted_squares_for`, and the C++ solution) is $O(n)$: exactly `n` loop iterations of $O(1)$ work. The prepend variant (`sorted_squares_while`) is $O(n^2)$, because each `list.insert(0, x)` shifts every element already in the list.
 
 ## Space Complexity
 
-The space complexity is $O(n)$ because we are creating a new array of size `n` to store the output. If we don't count the output as extra space, then the space complexity is $O(1)$.
+The output takes $O(n)$. The auxiliary space, excluding the output, is $O(1)$.
 
 ---
 

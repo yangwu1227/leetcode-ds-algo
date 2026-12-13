@@ -105,3 +105,9 @@ ls -l /usr/include/boost
 ls -l /usr/include/eigen3
   readlink -f /usr/include/eigen3
 ```
+
+## Interactive Visualizations
+
+Selected problems have step-by-step visualizations generated from the actual execution of their solutions, published to GitHub Pages and openable locally from each `viz/` folder. See [visualizer/README.md](visualizer/README.md) for how they work, how to build them, and how to add a problem.
+
+- [Squares of a Sorted Array](https://yangwu1227.github.io/leetcode-ds-algo/array_and_strings/two_pointers/viz/sorted_squares.html) ([walkthrough](array_and_strings/two_pointers/sorted_squares.md))
