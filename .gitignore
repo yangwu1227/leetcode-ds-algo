@@ -52,3 +52,6 @@ ipython_config.py
 .DS_Store
 
 .python-version
+
+# Compiled C++ executables produced by each solution Makefile
+**/c++/**/main

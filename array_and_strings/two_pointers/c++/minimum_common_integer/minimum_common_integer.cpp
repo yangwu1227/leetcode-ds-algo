@@ -1,5 +1,5 @@
 // minimum_common_integer.cpp
-#include "minimum_common_integer.h"
+#include "minimum_common_integer.hpp"
 #include <vector>
 
 int getCommon(const std::vector<int> &nums1, const std::vector<int> &nums2) 

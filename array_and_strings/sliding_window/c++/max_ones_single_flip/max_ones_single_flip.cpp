@@ -1,4 +1,4 @@
-#include "max_ones_single_flip.h"
+#include "max_ones_single_flip.hpp"
 #include <string>
 
 int findLength(const std::string &s)

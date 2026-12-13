@@ -7,7 +7,7 @@ bool isSubsequence(const std::string &s, const std::string &t)
     int sIndex = 0, tIndex = 0;
 
     // # The loop completes when we have checked every single character in s or t
-    while (sIndex < s.size() & tIndex < t.size())
+    while (sIndex < s.size() && tIndex < t.size())
     {
         if (s[sIndex] == t[tIndex])
         {

@@ -1,5 +1,5 @@
 // subarray_average.cpp
-#include "subarray_average.h"
+#include "subarray_average.hpp"
 #include <vector>
 
 double findMaxAverage(const std::vector<int> &nums, const int &k)
