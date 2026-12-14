@@ -4,6 +4,9 @@
 #include <map>
 #include <vector>
 #include <string>
+#include <algorithm>
+#include <iterator>
+#include <unordered_map>
 
 std::string vecToString(const std::vector<int> &vec)
 {

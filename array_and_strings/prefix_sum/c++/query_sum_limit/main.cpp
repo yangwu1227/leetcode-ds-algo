@@ -62,9 +62,10 @@ int main()
         }
         std::cout << "}, and limit = " << limit << ", the answer is ";
         std::cout << "{";
-        for (const auto &answer : ans)
+        // Index-based because std::vector<bool> yields temporary proxies, so comparing element addresses is meaningless
+        for (std::size_t k = 0; k < ans.size(); ++k)
         {
-            std::cout << std::boolalpha << answer << (&answer != &ans.back() ? ", " : "");
+            std::cout << std::boolalpha << ans[k] << (k + 1 < ans.size() ? ", " : "");
         }
         std::cout << "}" << std::endl;
     }

@@ -2,6 +2,7 @@
 #include <vector>
 #include <random>
 #include "custom_rng.hpp"
+#include <algorithm>
 
 std::vector<int> generateRandomVector(size_t size, int min, int max)
 {

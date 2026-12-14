@@ -1,6 +1,7 @@
 // equal_substring.cpp
 #include "equal_substring.hpp"
 #include <string>
+#include <cstdlib>
 
 int equalSubstring(const std::string &s, const std::string &t, const int maxCost)
 {

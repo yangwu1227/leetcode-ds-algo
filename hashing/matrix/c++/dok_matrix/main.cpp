@@ -6,6 +6,7 @@
 #include <vector>
 #include <Eigen/Sparse>
 #include <Eigen/Dense>
+#include <ctime>
 
 /* --------------------------- Print dense matrix --------------------------- */
 

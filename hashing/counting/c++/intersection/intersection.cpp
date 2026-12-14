@@ -3,6 +3,8 @@
 #include <vector>
 #include <unordered_map>
 #include <set>
+#include <algorithm>
+#include <iterator>
 
 std::vector<int> Intersection::loop(const std::vector<std::vector<int>> &nums)
 {

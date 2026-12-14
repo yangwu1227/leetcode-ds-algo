@@ -3,6 +3,7 @@
 #include "tree_node.hpp"
 #include <variant>
 #include <deque>
+#include <stdexcept>
 
 RangeSum::RangeSum(TreeNode::ptr &root, int low, int high) : root(std::move(root)), low(low), high(high) {};
 
@@ -27,7 +28,7 @@ int RangeSum::iterative()
     {
         TreeNode *currNode = queue.front();
         int currData;
-        if (std::holds_alternative<int>(root->data))
+        if (std::holds_alternative<int>(currNode->data))
         {
             currData = std::get<int>(currNode->data);
         }
@@ -58,9 +59,10 @@ int RangeSum::depthFirstSearch(TreeNode::ptr &node, int currSum)
         return 0;
 
     int cumulativeSum = 0;
-    int currData;
-    if (std::holds_alternative<int>(node->data))
-        currData = std::get<int>(node->data);
+    // Reject non-int nodes like the breadth-first version; reading an unset currData would be undefined behavior
+    if (!std::holds_alternative<int>(node->data))
+        throw std::invalid_argument("TreeNode data should be int for this algorithm");
+    const int currData = std::get<int>(node->data);
 
     // Add to sum if current data is within the range
     if (currData >= low && currData <= high)

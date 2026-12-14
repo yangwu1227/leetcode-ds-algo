@@ -4,6 +4,7 @@
 #include <string>
 #include <unordered_map>
 #include <algorithm> // For std::sort
+#include <iterator>
 
 std::vector<std::vector<std::string>> groupAnagrams(const std::vector<std::string> &strs)
 {

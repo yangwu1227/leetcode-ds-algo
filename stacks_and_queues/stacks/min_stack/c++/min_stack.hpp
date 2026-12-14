@@ -3,6 +3,7 @@
 #define MIN_STACK_HPP
 #include <deque>
 #include <stack>
+#include <ostream>
 
 /**
  * @class ListNode

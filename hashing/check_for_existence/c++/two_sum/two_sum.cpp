@@ -2,6 +2,7 @@
 #include "two_sum.hpp"
 #include <vector>
 #include <unordered_map>
+#include <algorithm>
 
 // Definition for onePassTwoSum
 std::vector<int> Solution::onePassTwoSum(const std::vector<int> &nums, int target)

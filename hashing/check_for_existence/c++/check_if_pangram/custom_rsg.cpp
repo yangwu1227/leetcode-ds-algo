@@ -2,6 +2,7 @@
 #include "custom_rsg.hpp"
 #include <string>
 #include <random>
+#include <algorithm>
 
 std::string generateRandomString(std::size_t length)
 {

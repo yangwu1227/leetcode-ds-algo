@@ -7,7 +7,8 @@
 int main()
 {
     Stack stack = Stack();
-    int numElements = generateRandomInteger(0, 100);
+    // The demo pops four times and reads the top after each pop, so it needs at least five elements
+    int numElements = generateRandomInteger(5, 100);
 
     for (int i = 0; i < numElements; i++)
     {

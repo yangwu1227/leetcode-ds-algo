@@ -3,6 +3,7 @@
 #include <vector>
 #include <unordered_map>
 #include <iostream>
+#include <cmath>
 
 void printQueries(const std::vector<std::vector<int>> &queries)
 {

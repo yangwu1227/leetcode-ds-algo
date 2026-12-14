@@ -4,6 +4,7 @@
 #include <unordered_map>
 #include <limits.h>
 #include <algorithm>
+#include <numeric>
 
 int MaxNumberTargetWord::loop(const std::string &text, const std::string &targetWord)
 {
